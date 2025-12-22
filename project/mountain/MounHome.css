@@ -1,0 +1,766 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+/* MounHome.css start */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+ul {
+    list-style: none;
+}
+
+
+
+ 
+body,html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+hr {
+    opacity: 0.4;
+}
+
+.video-bg {
+    z-index: -1;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 50%;
+}
+
+.video-bg video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#menu-toggle, .menu-btn {
+    display: none;
+}
+
+.video-bg::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+#mountain-home {
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 0 20px;
+    height: 50vh;
+    line-height: 30px;
+}
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    width: 68%;
+}
+
+.content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+
+.content .btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ff4b2b;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    text-decoration: none;
+    position: relative;
+}
+
+.content .btn i {
+    margin-left: 10px;
+}
+
+.content .btn:hover {
+    background: #ff391a81;
+    scale: .98;
+}
+
+
+
+/* MounHome.css end */
+
+/* Navbar.css start */
+ .navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 50px;
+    background: #222;
+    z-index: 1000;
+ }
+
+.navbar .logo {
+    color: #ff4b2b ;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 40px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #ff4b2b;
+}
+
+.navbar .scrolled {
+    background: rgba(0, 0, 0, 0.8);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+.navbar .regist {
+    display: flex;
+    gap: 10px;
+}
+
+.navbar .regist .login .btn {
+    padding: 8px 20px;
+    background: #ff4b2b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.navbar .regist .login .btn:hover {
+    background: #ff391a81;
+    scale: .98;
+}
+.navbar .regist .signup .btn {
+    padding: 8px 20px;
+    background: transparent;
+    color: white;
+    border: 2px solid #ff4b2b;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+.navbar .regist .signup .btn:hover {
+    background: #ff4b2b;
+    color: white;
+    scale: .98;
+}
+
+
+
+/* Navbar.css end */
+/*Home end */
+/*About start */
+.about- {
+  background-color: #f9fafb;
+}
+ .about- .about-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    align-items: center;
+ }
+ .about-content {
+    padding-left: 20px;
+ }
+ 
+ .about-content b,
+  .about-content a,
+  .about-content h2 {
+    text-align: left;
+  }
+  .about- h2 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #111827;
+    position: relative;
+  }
+  .about-text h2::after {
+    content: "";
+    width: 70px;
+    height: 4px;
+    background: #ef4444;
+    display: block;
+    margin-top: 10px;
+    border-radius: 2px;
+  }
+  .about-text b {
+    font-size: 17px;
+    line-height: 1.9;
+    color:#4b5563;
+    margin-bottom: 20px;
+  }
+   .about-content .img {
+    flex: 1;
+    margin-top: 20px;
+   }
+
+   .about-text a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+   }
+      
+
+.about- .img img {
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+}
+
+.about-text a:hover {
+    text-decoration: underline;
+    color: rgba(0, 0, 255, 0.568);
+}
+
+
+/*About end */  
+
+/*mountain start */
+
+.mountain {
+    width: 100%;
+    padding: 60px 50px;
+    background: #e0e0e0;
+    text-align: center;
+}
+
+.mountain h2 {
+    font-size: 2.5rem;
+    color: #222;
+    font-weight: bold;
+}
+
+.mountain b {
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.9;
+    max-width: 800px;
+    color: #555;
+}
+
+.mountain .mountain-content .mountains {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+}
+
+
+.mountain  img {
+    width: 100%;
+    height: 200px ;
+    border-top-right-radius:10px ;
+    border-top-left-radius:10px ;
+    object-fit: cover;
+}
+
+.mountain .mountain-content .mountains h2 {
+    font-size: 1.5rem;
+    margin: 10px 0;
+    color: #222;
+}
+
+.mountain .Mountain-item {
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    border-radius: 15px;
+    margin: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+.mountain  .Mountain-item:hover {
+    transform: translateY(-10px);
+}
+
+.mountain  .Mountain-item a {
+    text-decoration: none;
+    color: #ff4b2b;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.mountain  .Mountain-item a:hover {
+    text-decoration: underline;
+    color: rgba(18, 18, 179, 0.856);
+}
+
+.mountain .subtitel {
+    color: rgb(133, 120, 56);
+    margin-bottom: 40px;
+    border: 2px solid #222;
+    width: fit-content;
+    border-radius: 10px;
+    padding: 5px 15px;
+    justify-self: center;
+}
+
+
+
+/*mountain end */
+/*Feature start */
+
+.Feature {
+    padding: 100px 50px;
+    background: #fafafa;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('NaturalMountan.avif');
+    background-size: cover;
+    background-position: center;
+    text-align: left;
+}
+
+.Feature h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.Feature .content-Feature {
+    display: flex;
+    gap: 50px;
+    color: white;
+}
+
+.Feature .info-content {
+    flex: 1;
+    transition: all .5s ease;
+    padding: 10px;
+}
+.Feature .info-content:hover {
+    background-color: #d0d0d027;
+}
+.Feature .info-content p {
+    color: #555;
+}
+
+.Feature .info-content p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #e0e0e0;
+}
+
+
+
+
+
+
+
+
+/*Feature end */
+/*CTA start */
+.cta {
+    padding: 80px 50px;
+    background: #111;
+    color: #fff;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #C7EDE6;
+    text-shadow: 0 2px 8px rgb(0,0,0,0.4 );
+}
+
+.cta p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #d0d0d0;
+}
+
+.cta .btn {
+    padding: 10px 30px;
+    background: white;
+    color: #ff4b2b;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.cta .btn:hover {
+    background: #ff391a81;
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgb(0,0,0,0.3 );
+}
+
+
+/*CTA end */
+/* Footer.css start */
+ footer {
+    background: #222;
+    color: white;
+    padding: 40px 50px;
+    display: flex; 
+    gap: 50px;
+ }
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+}
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+   
+}
+.footer-content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #ff4b2b;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-section {
+    display: block;
+    text-align: center;
+}
+.footer-section p,
+.footer-section a {
+    color: #ccc;
+    text-decoration: none;
+    line-height: 1.6;
+    transition: all 0.3s ease;
+}
+.footer-section a:hover {
+    color: #ff4b2b;
+    text-decoration: underline;
+}
+.footer-bottom{
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.footer-bottom-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #aaa;
+    width: 100%;
+}
+
+.follow-us {
+    display: inline-block;
+}
+.follow-us a {
+    margin-right: 15px;
+    color: #ccc;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    padding: 8px;
+}
+.follow-us a:hover {
+    color: #ff4b2b;
+    border: 2px solid #ff4b2b;
+}
+
+
+
+
+
+ /* Footer.css end */
+ /* Responsive.css start */
+@media screen and (max-width: 768px) {
+    .navbar {
+        padding: 8px 20px;
+        gap: 20px;
+    }
+    #menu-toggel {
+    display: block;
+    position: absolute;
+    left: -9999px;
+}
+
+.menu-btn {
+    display: flex;
+    margin-left:auto;
+}
+.menu-btn .fa-xmark {
+    display: none;
+}
+
+.menu-btn i {
+    color: #fff;
+    padding: 10px;
+    cursor: pointer;
+
+}
+
+
+.menu-btn i:hover { 
+    color: #ff4b2b;
+}
+
+   .menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    display: none;
+  }
+
+    .menu ul {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+   .navbar ul li a {
+    font-size: large;
+    font-weight: bold;
+   }
+   .menu-btn i {
+    font-size: 1.6rem;
+   }
+
+    
+    .menu-btn {
+    display: block;
+  }
+  
+
+  .menu {
+    display: none;
+    width: 100%;
+    max-height: fit-content;
+  }
+
+  .menu ul {
+    flex-direction: column;
+  }
+
+  /* فتح المينيو */
+  #menu-toggle:checked ~ .menu {
+    display: block;
+  }
+
+  /* تبديل الأيقونات */
+  #menu-toggle:checked + .menu-btn .fa-bars {
+    display: none;
+  }
+
+  #menu-toggle:checked + .menu-btn .fa-xmark {
+    display: inline-block;
+  }
+
+
+
+  .content h1 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+  }
+
+
+    .navbar .logo {
+        font-size: 1.2rem;
+    }
+    
+    .about h2 {
+        margin-left:80px ;
+        
+    }
+    .about .about-content {
+        flex-direction: column-reverse;
+        text-align: center;
+        display: flex;
+    }
+
+    .about .about-content .img,
+    .about .about-content .about-text {
+        padding: 0;
+        margin: 0;
+    }
+     .mountain .title-mountain {
+        width: 100%;
+        display: inline-flex;
+        justify-content: center;
+        margin: 0 auto 20px auto;
+
+    }
+    .about-text .title {
+        font-size: 2rem;
+        margin-top: 10px;
+    }
+
+    .mountain .mountain-content .mountains {
+        grid-template-columns: 1fr;
+    }
+
+    .Feature .content-Feature {
+        flex-direction: column;
+        text-align: center;
+    }
+    .Feature h2 {
+        font-size: 2rem;
+        margin: 0 auto;
+        margin-bottom: 15px;
+    }
+    .cta h2 {
+        font-size: 2rem;
+        margin: 0 auto;
+    }
+    .footer-content h2 {
+        margin: 0 auto;
+    }
+    .follow-us {
+        margin: 0 auto;
+    }
+    
+    
+}
+
+
+
+
+
+
+ /* Responsive.css end mobile */
+ /*Responsive .css start tablet*/
+
+@media screen  and (max-width: 1000px) { 
+ 
+    .navbar {
+        padding: 8px 20px;
+        gap: 20px;
+    }
+    #menu-toggel {
+    display: block;
+    position: absolute;
+    left: -9999px;
+}
+.fa-bars {
+    font-size: 1.5rem;
+}
+
+.menu-btn {
+    display: flex;
+    margin-left:auto;
+}
+.menu-btn .fa-xmark {
+    display: none;
+}
+
+.menu-btn i {
+    color: #fff;
+    padding: 10px;
+    cursor: pointer;
+
+}
+
+
+.menu-btn i:hover { 
+    color: #ff4b2b;
+}
+
+    .menu {
+        height: 100vh;
+        width: 100%;
+        flex-direction: column;
+        background-color: #222;
+        position: absolute;
+        top: 60px;
+        left: 1px;
+        text-align: center;
+        padding-top: 20px;
+        display: none;
+    }
+
+
+
+  /* فتح المينيو */
+  #menu-toggle:checked ~ .menu {
+    display: block;
+  }
+
+  /* تبديل الأيقونات */
+  #menu-toggle:checked + .menu-btn .fa-bars {
+    display: none;
+  }
+
+  #menu-toggle:checked + .menu-btn .fa-xmark {
+    display: inline-block;
+  }
+  #about .about-content {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  #about .about-content img {
+    background-size:cover ;
+    background-color: red;
+
+  }
+  .Feature .content-Feature {
+        flex-direction: column;
+        text-align: center;
+  }
+  .mountain .mountain-content .mountains {
+        grid-template-columns: 2fr;
+    }
+    .follow-us {
+        margin: 0 auto;
+    }
+}
+
+
+ /*Responsive .css end tablet*/

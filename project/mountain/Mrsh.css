@@ -1,0 +1,10 @@
+body {
+    background: linear-gradient(120deg,#866,#676);
+}
+h1 {
+    font-size:30px;
+    display:flex;
+    justify-content: center;
+    color: red;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
